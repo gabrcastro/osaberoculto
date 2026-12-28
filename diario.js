@@ -27,7 +27,8 @@ function rascunho(){
 }
 function texto(){
   const [a,m,d]=$('data').value.split('-');
-  return `## ${d}/${m}/${a} · ${$('dia').value}\nHorário: ${$('inicio').value} às ${$('fim').value}\nLua: ${$('lua').value}\nHora planetária: ${$('planeta').value}\nComo estou: ${$('como').value}\nSono (1 a 10): ${$('sono').value}\nHoras dormidas: ${$('dormidas').value}\n\n### Preparatório\n${$('preparo').value}\n\n### Práticas\n`+praticas().map(p=>`#### ${p.nome}\n${p.texto}`).join('\n\n')+'\n\n';
+  const campos=[['Horário',$('inicio').value+' às '+$('fim').value],['Lua',$('lua').value],['Hora planetária',$('planeta').value],['Como estou',$('como').value],['Sono (1 a 10)',$('sono').value],['Horas dormidas',$('dormidas').value],['Preparatório',$('preparo').value]];
+  return [`## ${d}/${m}/${a} · ${$('dia').value}`,...campos.map(([k,v])=>`**${k}:** ${v}`),...praticas().map(p=>`**${p.nome||'Prática'}:** ${p.texto}`)].join('\n\n')+'\n';
 }
 $('f').addEventListener('input',e=>{
   const id=e.target.id;

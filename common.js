@@ -32,5 +32,6 @@ function lua(q){
   return['Nova','Crescente','Quarto crescente','Gibosa crescente','Cheia','Gibosa minguante','Quarto minguante','Minguante'][Math.round(idade/c*8)%8];
 }
 addEventListener('DOMContentLoaded',()=>{
-  document.getElementById('tema').onclick=()=>{const t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;gravar('tema',t)};
+  const b=document.getElementById('tema'),marca=()=>b.setAttribute('aria-checked',root.dataset.theme==='dark');
+  b.onclick=()=>{const t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;gravar('tema',t);marca()};marca();
 });
