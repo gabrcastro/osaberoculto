@@ -17,15 +17,20 @@ function sol(data){
   const conv=x=>new Date((x+.5-2440588)*864e5);
   return{nascer:conv(2*noon-set),por:conv(set)};
 }
-function horaPlanetaria(q){
+// As 24 horas planetárias do "dia planetário" que contém q (do nascer do sol ao nascer seguinte)
+function horasDe(q){
   let base=new Date(q),s=sol(base);
   if(q<s.nascer){base.setDate(base.getDate()-1);s=sol(base)}
   const amanha=new Date(base);amanha.setDate(amanha.getDate()+1);
-  const dia=q<s.por;
-  const ini=dia?s.nascer:s.por,fim=dia?s.por:sol(amanha).nascer;
-  const dur=(fim-ini)/12,i=Math.min(11,Math.floor((q-ini)/dur));
-  const primeiro=[3,6,2,5,1,4,0][base.getDay()];
-  return{planeta:PLANETAS[(primeiro+i+(dia?0:12))%7],fim:new Date(+ini+(i+1)*dur)};
+  const primeiro=[3,6,2,5,1,4,0][base.getDay()],lista=[];
+  [[s.nascer,s.por,true],[s.por,sol(amanha).nascer,false]].forEach(([ini,fim,dia],t)=>{
+    const dur=(fim-ini)/12;
+    for(let i=0;i<12;i++)lista.push({planeta:PLANETAS[(primeiro+i+t*12)%7],ini:new Date(+ini+i*dur),fim:new Date(+ini+(i+1)*dur),hora:i+1,dia});
+  });
+  return{base,lista};
+}
+function horaPlanetaria(q){
+  return horasDe(q).lista.find(h=>q<h.fim)||horasDe(q).lista[23];
 }
 function lua(q){
   const c=29.530588853,idade=(((q-Date.UTC(2000,0,6,18,14))/864e5)%c+c)%c;

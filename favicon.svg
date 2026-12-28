@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .a{color:#6b4a1f}.o{fill:#1e1a16}.p{fill:#efe9de}
+    @media (prefers-color-scheme: dark){.a{color:#c9a55c}.o{fill:#e8dfcc}.p{fill:#0e0d0b}}
+  </style>
+  <g class="a">
+    <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="3.5"/>
+    <path d="M26.5 34A10 10 0 1 1 37.5 34L40 49H24Z" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round"/>
+    <path class="o" d="M25 26Q32 19.5 39 26Q32 32.5 25 26Z"/>
+    <circle cx="32" cy="26" r="3" fill="currentColor"/>
+    <circle class="p" cx="32" cy="26" r="1.2"/>
+  </g>
+</svg>

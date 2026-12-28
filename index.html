@@ -5,24 +5,95 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>O Saber Oculto</title>
 <meta name="description" content="O Saber Oculto: ocultismo, esoterismo, mistérios e terror, com pesquisa e respeito pelo tema.">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<meta property="og:title" content="O Saber Oculto">
+<meta property="og:description" content="Ocultismo · Esoterismo · Mistérios · Terror">
+<meta name="theme-color" content="#0E0D0B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script src="common.js"></script>
 </head>
 <body>
-<header class="top"><nav class="wrap"><a class="brand" href="./">O Saber Oculto</a><a href="./#apps">Aplicativos</a><a href="./#sobre">Sobre</a><button id="tema" type="button">Claro / escuro</button></nav></header>
+<header class="top"><nav class="wrap">
+<a class="brand" href="./"><svg class="mini" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M26.5 34A10 10 0 1 1 37.5 34L40 49H24Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="M25 26Q32 19.5 39 26Q32 32.5 25 26Z" fill="var(--text)"/><circle cx="32" cy="26" r="3" fill="currentColor"/><circle cx="32" cy="26" r="1.2" fill="var(--bg)"/></svg><span>O Saber Oculto</span></a>
+<a href="horas.html">Horas<span class="longo"> planetárias</span></a><a href="diario.html">Diário<span class="longo"> Mágico</span></a><a class="opcional" href="./#sobre">Sobre</a>
+<button id="tema" type="button" role="switch" aria-label="Tema escuro"><span aria-hidden="true">☀</span><span aria-hidden="true">☾</span><i></i></button>
+</nav></header>
+
 <main class="wrap">
-<div class="hero">
-<div><h1>Ocultismo, esoterismo, mistérios e terror</h1>
+<section class="abertura" aria-labelledby="titulo">
+<svg class="logo" viewBox="0 0 200 200" role="img" aria-label="Símbolo do canal: uma fechadura com um olho dentro de um círculo">
+<circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-width="2.4"/>
+<circle cx="100" cy="100" r="82" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/>
+<path d="M100 3l3 5-3 5-3-5zM100 187l3 5-3 5-3-5zM3 100l5-3 5 3-5 3zM187 100l5-3 5 3-5 3z" fill="currentColor"/>
+<path d="M82 106A30 30 0 1 1 118 106L126 152H74Z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M80 82Q100 64 120 82Q100 100 80 82Z" fill="none" stroke="var(--text)" stroke-width="2.2"/>
+<circle cx="100" cy="82" r="7" fill="currentColor"/>
+<circle cx="100" cy="82" r="2.6" fill="var(--bg)"/>
+<line x1="100" y1="118" x2="100" y2="140" stroke="currentColor" stroke-width="1.2" opacity=".6"/>
+</svg>
+<h1 id="titulo">O Saber Oculto</h1>
+<p class="tagline">Ocultismo · Esoterismo · Mistérios · Terror</p>
 <p class="lead">Estudo com pesquisa e respeito pelo tema. Lenda e fato andam lado a lado, mas cada um com o seu nome.</p>
-<div class="actions"><a class="btn primary" href="https://www.youtube.com/@osaberocultocanal" target="_blank" rel="noopener">Ver no YouTube</a><a class="btn" href="https://www.instagram.com/o.saberoculto" target="_blank" rel="noopener">Instagram</a></div></div>
-<div class="card hora">Hora planetária agora<b id="planeta">…</b><span id="ate"></span><p id="lua"></p></div>
+<div class="redes">
+<a class="rede" href="https://www.youtube.com/@osaberocultocanal" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15V9l5.8 3Z"/></svg>YouTube</a>
+<a class="rede" href="https://www.instagram.com/o.saberoculto" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
 </div>
-<section id="apps"><h2>Aplicativos</h2>
-<div class="card"><h3>Diário Mágico</h3><p>Registre suas práticas com lua, dia e hora planetária preenchidos automaticamente.</p><a class="btn primary" href="diario.html">Abrir o diário</a></div></section>
-<section id="sobre"><h2>Sobre o canal</h2><p>Feito por um estudante de ocultismo.</p><p>O primeiro vídeo está a caminho.</p></section>
+</section>
+
+<div class="divisor" aria-hidden="true"><svg viewBox="0 0 150 14"><circle cx="15" cy="7" r="5" fill="currentColor"/><path d="M45 2a5 5 0 0 1 0 10Z" fill="currentColor"/><circle cx="45" cy="7" r="5"/><circle cx="75" cy="7" r="6"/><path d="M105 2a5 5 0 0 0 0 10Z" fill="currentColor"/><circle cx="105" cy="7" r="5"/><circle cx="135" cy="7" r="5" fill="currentColor"/></svg></div>
+
+<section class="hora" aria-labelledby="hora-t">
+<h2 id="hora-t">Hora planetária</h2>
+<svg id="orbe" viewBox="0 0 320 320" aria-hidden="true"></svg>
+<p class="hora-nome" id="planeta">…</p>
+<p class="hora-info"><span id="nhora"></span> · <span id="ate"></span><br><span id="lua"></span></p>
+<a class="mais" href="horas.html">Entender as horas planetárias →</a>
+</section>
+
+<div class="divisor" aria-hidden="true"><svg viewBox="0 0 150 14"><circle cx="15" cy="7" r="5" fill="currentColor"/><path d="M45 2a5 5 0 0 1 0 10Z" fill="currentColor"/><circle cx="45" cy="7" r="5"/><circle cx="75" cy="7" r="6"/><path d="M105 2a5 5 0 0 0 0 10Z" fill="currentColor"/><circle cx="105" cy="7" r="5"/><circle cx="135" cy="7" r="5" fill="currentColor"/></svg></div>
+
+<section id="sobre" class="sobre">
+<h2>Sobre o canal</h2>
+<p>O Saber Oculto mergulha em ocultismo, esoterismo, mistérios e histórias de terror. Feito por um estudante de ocultismo.</p>
+<p class="nota">O primeiro vídeo está a caminho.</p>
+</section>
 </main>
+
 <footer><div class="wrap">Contato: <a href="mailto:contato@osaberoculto.com.br">contato@osaberoculto.com.br</a></div></footer>
-<script>function at(){const n=new Date(),h=horaPlanetaria(n);planeta.textContent=h.planeta;ate.textContent='até '+h.fim.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});document.getElementById('lua').textContent='Lua: '+lua(n)}at();setInterval(at,60000)</script>
+<script>
+const GLIFO={'Saturno':'♄','Júpiter':'♃','Marte':'♂','Sol':'☉','Vênus':'♀','Mercúrio':'☿','Lua':'☽'};
+const NS='http://www.w3.org/2000/svg',orbe=document.getElementById('orbe');
+function el(tag,attrs,txt){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(txt)e.textContent=txt+'\uFE0E';orbe.append(e);return e}
+function desenhar(h){
+  orbe.replaceChildren();
+  const C=160,pos=(r,a)=>[C+r*Math.sin(a),C-r*Math.cos(a)];
+  el('circle',{cx:C,cy:C,r:152,class:'anel'});
+  el('circle',{cx:C,cy:C,r:142,class:'anel gira'});
+  for(let k=0;k<12;k++){const a=k/12*2*Math.PI,on=k===h.hora-1,[x1,y1]=pos(on?132:138,a),[x2,y2]=pos(146,a);el('line',{x1,y1,x2,y2,class:on?'tique on':'tique'})}
+  el('circle',{cx:C,cy:C,r:100,class:'orbita'});
+  const i=PLANETAS.indexOf(h.planeta);
+  const [px,py]=pos(100,i/7*2*Math.PI),[qx,qy]=pos(46,i/7*2*Math.PI);
+  el('line',{x1:qx,y1:qy,x2:px,y2:py,class:'ponteiro'});
+  PLANETAS.forEach((p,k)=>{const[x,y]=pos(100,k/7*2*Math.PI),on=k===i;
+    el('circle',{cx:x,cy:y,r:on?19:14,class:on?'no on':'no'});
+    el('text',{x,y,class:on?'glifo on':'glifo'},GLIFO[p])});
+  el('circle',{cx:C,cy:C,r:46,class:'centro'});
+  el('text',{x:C,y:C,class:'glifo grande'},GLIFO[h.planeta]);
+}
+function at(){
+  const n=new Date(),h=horaPlanetaria(n);
+  desenhar(h);
+  planeta.textContent=h.planeta;
+  nhora.textContent=h.hora+'ª hora '+(h.dia?'do dia':'da noite');
+  ate.textContent='até '+h.fim.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+  document.getElementById('lua').textContent='Lua '+lua(n).toLowerCase();
+}
+at();setInterval(at,60000);
+</script>
 </body>
 </html>

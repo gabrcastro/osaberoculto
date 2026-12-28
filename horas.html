@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horas planetárias · O Saber Oculto</title>
+<meta name="description" content="O que são as horas planetárias, como são calculadas e a tabela de hoje, por O Saber Oculto.">
+<meta property="og:title" content="O Saber Oculto">
+<meta property="og:description" content="Ocultismo · Esoterismo · Mistérios · Terror">
+<meta name="theme-color" content="#0E0D0B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="common.js"></script>
+</head>
+<body>
+<header class="top"><nav class="wrap">
+<a class="brand" href="./"><svg class="mini" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M26.5 34A10 10 0 1 1 37.5 34L40 49H24Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="M25 26Q32 19.5 39 26Q32 32.5 25 26Z" fill="var(--text)"/><circle cx="32" cy="26" r="3" fill="currentColor"/><circle cx="32" cy="26" r="1.2" fill="var(--bg)"/></svg><span>O Saber Oculto</span></a>
+<a href="horas.html">Horas<span class="longo"> planetárias</span></a><a href="diario.html">Diário<span class="longo"> Mágico</span></a><a class="opcional" href="./#sobre">Sobre</a>
+<button id="tema" type="button" role="switch" aria-label="Tema escuro"><span aria-hidden="true">☀</span><span aria-hidden="true">☾</span><i></i></button>
+</nav></header>
+
+<main class="wrap narrow texto">
+<section>
+<h1>Horas planetárias</h1>
+<p class="lead">Uma das ferramentas mais antigas da magia e da astrologia tradicional: cada hora do dia é regida por um dos sete planetas clássicos.</p>
+
+<h2>Hoje</h2>
+<p id="regente"></p>
+<table class="hoje"><thead><tr><th></th><th>Hora</th><th>Planeta</th><th>Horário</th></tr></thead><tbody id="tabela"></tbody></table>
+<p class="fonte">Horários calculados pelo nascer e pôr do sol em São Paulo. A hora atual aparece destacada.</p>
+
+<h2>O que são</h2>
+<p>Na tradição, o dia não começa à meia-noite, e sim ao nascer do sol. O período de luz, do nascer ao pôr do sol, é dividido em 12 partes iguais, e a noite, do pôr do sol ao nascer seguinte, em outras 12. Cada uma dessas 24 partes é uma hora planetária, e cada uma tem um planeta regente.</p>
+
+<h2>A ordem caldeia</h2>
+<p>Os regentes se revezam sempre na mesma sequência, do planeta que parece andar mais devagar no céu ao mais rápido:</p>
+<ol class="ordem"><li><b>♄&#xFE0E;</b> Saturno</li><li><b>♃&#xFE0E;</b> Júpiter</li><li><b>♂&#xFE0E;</b> Marte</li><li><b>☉&#xFE0E;</b> Sol</li><li><b>♀&#xFE0E;</b> Vênus</li><li><b>☿&#xFE0E;</b> Mercúrio</li><li><b>☽&#xFE0E;</b> Lua</li></ol>
+<p>Depois da Lua, a sequência volta para Saturno e segue assim, sem interrupção, hora após hora.</p>
+
+<h2>O regente do dia</h2>
+<p>A primeira hora depois do nascer do sol pertence ao planeta que rege o dia da semana. Os nomes dos dias guardam isso até hoje em várias línguas: domingo é do Sol (<i>Sunday</i>), segunda da Lua (<i>lunes</i>), terça de Marte (<i>martes</i>), quarta de Mercúrio (<i>miércoles</i>), quinta de Júpiter (<i>jueves</i>), sexta de Vênus (<i>viernes</i>) e sábado de Saturno (<i>Saturday</i>).</p>
+<p>E não é coincidência: como 24 horas seguindo a ordem caldeia avançam três posições na lista, a primeira hora do dia seguinte cai exatamente no regente do próximo dia da semana.</p>
+
+<h2>Por que a hora não tem 60 minutos</h2>
+<p>Como o dia e a noite são divididos em 12 partes cada, a duração muda com a estação e com o lugar. No verão, as horas do dia ficam mais longas e as da noite mais curtas; no inverno, o contrário. Só nos equinócios as 24 horas planetárias têm cerca de 60 minutos.</p>
+
+<h2>Como calcular à mão</h2>
+<ol class="usos">
+<li>Veja o horário do nascer e do pôr do sol na sua cidade.</li>
+<li>Divida o tempo de luz por 12: essa é a duração de cada hora do dia. Faça o mesmo com a noite.</li>
+<li>A primeira hora é do regente do dia da semana.</li>
+<li>Siga a ordem caldeia para as horas seguintes.</li>
+</ol>
+
+<h2>Usos na tradição</h2>
+<p>Grimórios como o <i>Heptameron</i> e a <i>Clavícula de Salomão</i>, e tratados como o <i>Picatrix</i>, recomendam escolher a hora conforme a natureza do trabalho. As associações mais comuns:</p>
+<ul class="usos">
+<li><b>Sol:</b> sucesso, vitalidade, reconhecimento.</li>
+<li><b>Lua:</b> sonhos, intuição, viagens, assuntos do lar.</li>
+<li><b>Marte:</b> coragem, proteção, cortar o que atrapalha.</li>
+<li><b>Mercúrio:</b> estudo, escrita, comunicação, negócios.</li>
+<li><b>Júpiter:</b> prosperidade, expansão, justiça.</li>
+<li><b>Vênus:</b> amor, amizade, arte, harmonia.</li>
+<li><b>Saturno:</b> disciplina, limites, encerramentos, banimentos.</li>
+</ul>
+<p class="nota">Isto é tradição esotérica, não ciência. Apresentamos como ela foi registrada, para quem estuda ou pratica.</p>
+
+<div class="actions" style="margin-top:32px"><a class="btn primary" href="diario.html">Registrar uma prática no Diário</a></div>
+</section>
+</main>
+
+<footer><div class="wrap">Contato: <a href="mailto:contato@osaberoculto.com.br">contato@osaberoculto.com.br</a></div></footer>
+<script>
+const GLIFO={'Saturno':'♄','Júpiter':'♃','Marte':'♂','Sol':'☉','Vênus':'♀','Mercúrio':'☿','Lua':'☽'};
+const hm=d=>d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+function montar(){
+  const agora=new Date(),{base,lista}=horasDe(agora);
+  regente.textContent=DIAS[base.getDay()]+', dia regido por '+lista[0].planeta+'. Nascer do sol às '+hm(lista[0].ini)+', pôr do sol às '+hm(lista[12].ini)+'.';
+  tabela.innerHTML='';
+  lista.forEach((h,i)=>{
+    if(i%12===0){const r=tabela.insertRow();r.className='sep';const c=r.insertCell();c.colSpan=4;c.textContent=i?'Horas da noite':'Horas do dia'}
+    const r=tabela.insertRow();if(agora>=h.ini&&agora<h.fim)r.className='agora';
+    [GLIFO[h.planeta]+'\uFE0E',h.hora+'ª',h.planeta,hm(h.ini)+' – '+hm(h.fim)].forEach((t,k)=>{const c=r.insertCell();c.textContent=t;if(!k)c.className='g'});
+  });
+}
+montar();setInterval(montar,60000);
+</script>
+</body>
+</html>
