@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diário Mágico · O Saber Oculto</title>
+<meta name="description" content="O Saber Oculto: ocultismo, esoterismo, mistérios e terror, com pesquisa e respeito pelo tema.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="common.js"></script>
+</head>
+<body>
+<header class="top"><nav class="wrap"><a class="brand" href="./">O Saber Oculto</a><a href="./#apps">Aplicativos</a><a href="./#sobre">Sobre</a><button id="tema" type="button">Claro / escuro</button></nav></header>
+<main class="wrap narrow"><section>
+<h1>Diário Mágico</h1><p class="lead">O rascunho fica salvo neste navegador enquanto você escreve.</p>
+<form id="f" class="card">
+<div class="grid">
+<label class="">Data<input id="data" type="date" required></label><label>Dia da semana<select id="dia"></select></label>
+<label class="">Hora de início<input id="inicio" type="time" ></label><label class="">Hora de término<input id="fim" type="time" ></label>
+<label>Lua do dia<select id="lua"></select></label><label>Hora planetária<select id="planeta"></select></label>
+<label class="full">Como estou<input id="como" type="text" ></label>
+<label>Sono: <output id="sonoN"></output><input id="sono" type="range" min="1" max="10" value="5"></label>
+<label class="">Horas dormidas<input id="dormidas" type="number" min="0" max="24" step="0.5"></label>
+<label class="full">Preparatório antes das práticas<textarea id="preparo"></textarea></label>
+</div>
+<h2>Práticas</h2><div id="praticas"></div>
+<button type="button" id="mais">Adicionar prática</button>
+<div class="actions"><button class="primary">Salvar no Docs</button><button type="button" id="baixar">Baixar .md</button><button type="button" id="limpar">Limpar</button></div>
+<p id="status" role="status"></p>
+<details><summary>Conexão com o Google Docs</summary><div class="grid"><label class="full">URL do Apps Script<input id="url" type="url" ></label><label class="full">Chave secreta<input id="chave" type="password" ></label></div></details>
+</form></section></main>
+<footer><div class="wrap">Contato: <a href="mailto:contato@osaberoculto.com.br">contato@osaberoculto.com.br</a></div></footer>
+<script></script><script src="diario.js"></script>
+</body>
+</html>

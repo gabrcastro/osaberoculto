@@ -1,0 +1,28 @@
+:root{--bg:#f4efe6;--card:#fff;--text:#1e1a22;--muted:#625b68;--line:#e0d8ca;--accent:#4b3080;--on:#fff;color-scheme:light}
+:root[data-theme=dark]{--bg:#0e0d0b;--card:#171511;--text:#e8dfcc;--muted:#a89f8c;--line:#37301f;--accent:#c9a55c;--on:#0e0d0b;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 Inter,system-ui,sans-serif}
+h1,h2,h3,.brand{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:clamp(2.6rem,6vw,4.5rem)}h2{font-size:2rem}a{color:var(--accent)}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}.narrow{max-width:760px}
+.top{border-bottom:1px solid var(--line)}.top .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;padding-block:14px}
+.brand{font-size:1.6rem;color:var(--text);text-decoration:none;margin-right:auto}
+.top a:not(.brand){color:var(--muted);text-decoration:none}
+button,.btn{font:inherit;min-height:44px;padding:8px 20px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.primary{background:var(--accent);border-color:var(--accent);color:var(--on)!important}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+section,.hero{padding-block:48px}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+.lead{font-size:1.25rem;color:var(--muted)}.actions{display:flex;flex-wrap:wrap;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.hora{text-align:center}.hora b{display:block;font:600 3.5rem 'Cormorant Garamond',serif;color:var(--accent)}
+.video{width:100%;aspect-ratio:16/9;border:0;border-radius:12px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:6px;font-size:.95rem}
+input,select,textarea{font:inherit;width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
+textarea{min-height:110px;resize:vertical}input[type=range]{padding:0;accent-color:var(--accent)}
+form{display:flex;flex-direction:column;gap:20px}
+.pratica{display:flex;flex-direction:column;gap:8px;border-left:3px solid var(--accent);padding-left:14px}
+.pratica button{align-self:flex-start}
+footer{border-top:1px solid var(--line);color:var(--muted);padding-block:24px;margin-top:32px}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
